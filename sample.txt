@@ -1,11 +1,13 @@
 Introduction to Git and GitHub 
 (FSD-C-WE-E-B45)
 
+init -- push
 
-git init
+
+
 git add .
 git commit -m "first commit"
-git branch -M main
+git push
 
 
 $ git commit -m "first commit"
